@@ -26,6 +26,7 @@ Is there so many options you have developed choice paralysis? Here is the commun
 - [Calamity](https://github.com/lukeslaboratory/Calamity-Toolhead) -Toolhead for Voron 2.4 and Trident.
 - [Crown Cooler](https://github.com/sneakytreesnake/CrownCooler) -Toolhead for Voron 2.4 and Trident, lightweight toolhead, features support for the Stealthburner X carriage, CPAP, standalone extruders, and UHF hotends.
 - [DK's Monolith](https://github.com/Kizime123/DKs-Monolith-Toolhead) -Toolhead for Monolith gantry.
+- [DownDraft](https://vorondesign.com/voron_downdraft) -Toolhead for Voron Trident, V2, Legacy, and Switchwire. Features support for 4010/5015 parts cooling, SF/HF/UHF hotends, and standalone extruders. Supports the Voron Chariot carriage.
 - [Dragon Brick](https://github.com/robwaldhauser/Dragon-Brick) -Toolhead designed for Madmax toolchanger, variant of dragon burner, features a compact size and a front mounted PCB.
 - [Dragon Burner](https://github.com/chirpy2605/voron/tree/main/V0/Dragon_Burner) -Lightweight toolhead for Printers for Ants.
 - [EVA](https://main.eva-3d.page) -Modular toolhead for MGN12/15 CoreXY printers, designed for Ratrig.
